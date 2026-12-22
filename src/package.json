@@ -1,0 +1,14 @@
+{
+  "name": "hemmakollen",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Rawan Ayoub",
+  "scripts": { "bygg": "node bygg.js" },
+  "devDependencies": {
+    "@babel/core": "8.1.9",
+    "@babel/preset-env": "8.1.5",
+    "core-js": "3.52.0",
+    "esbuild": "0.28.2",
+    "whatwg-fetch": "3.6.20"
+  }
+}
