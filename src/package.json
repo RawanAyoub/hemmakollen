@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "author": "Rawan Ayoub",
+  "license": "MIT",
   "scripts": { "bygg": "node bygg.js" },
   "devDependencies": {
     "@babel/core": "8.1.9",

@@ -141,6 +141,10 @@ Resultatet hamnar i `public`.
 * Typsnittet Montserrat, SIL Open Font License
 * core-js och whatwg-fetch, MIT
 
-Licenstexterna ligger i mappen `licenser`.
+Deras licenstexter ligger i mappen `licenser`.
+
+## Licens
+
+[MIT](LICENSE). Använd, ändra och dela fritt, så länge namnet och licenstexten följer med.
 
 Skapad av Rawan Ayoub.
